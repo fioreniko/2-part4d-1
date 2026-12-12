@@ -3,7 +3,7 @@
     {
       "id": "1",
       "content": "HTML is easy",
-      "important": true
+      "important": false
     },
     {
       "id": "2",
@@ -13,11 +13,11 @@
     {
       "id": "3",
       "content": "GET and POST are the most important methods of HTTP protocol",
-      "important": true
+      "important": false
     },
     {
       "content": "React state updates must be immutable",
-      "important": true,
+      "important": false,
       "id": "BNDJk-DawKw"
     },
     {
@@ -27,8 +27,14 @@
     },
     {
       "content": "Axios returns promises for all HTTP requests",
-      "important": true,
+      "important": false,
       "id": "oUgi1ewa8r8"
+    },
+    {
+      "content": "pronto",
+      "important": false,
+      "id": "LM23jQTm3zU"
     }
-  ]
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }
